@@ -1,0 +1,14 @@
+# On ignore le dossier de compilation Maven
+target/
+
+# On ignore les fichiers de configuration d'Eclipse
+.settings/
+.classpath
+.project
+
+# On ignore les fichiers de configuration d'IntelliJ
+.idea/
+*.iml
+
+# On ignore les fichiers de base de données SQLite locaux
+*.db
